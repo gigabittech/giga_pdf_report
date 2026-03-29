@@ -1,0 +1,85 @@
+/* Base styles applied to all Giga reports */
+
+/* Font sizes */
+.giga-font-small { font-size: 11px; }
+.giga-font-medium { font-size: 13px; }
+.giga-font-large { font-size: 15px; }
+
+.giga-report {
+    color: #333333;
+    line-height: 1.5;
+}
+
+.giga-header {
+    margin-bottom: 20px;
+}
+
+.giga-doc-title h2 {
+    font-size: 24px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.giga-customer-info {
+    margin-bottom: 20px;
+}
+
+.giga-metadata {
+    margin-bottom: 30px;
+}
+
+.giga-table {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+}
+
+.giga-table th, .giga-table td {
+    padding: 8px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.giga-totals-table {
+    width: 100%;
+}
+
+.giga-totals-table td {
+    padding: 5px 0;
+}
+
+.giga-notes, .giga-payment-terms {
+    margin-top: 30px;
+    page-break-inside: avoid;
+}
+
+.giga-footer {
+    border-top: 1px solid #dddddd;
+    padding-top: 10px;
+    font-size: 11px;
+    color: #777777;
+}
+
+.giga-custom-footer {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.giga-pagination {
+    font-size: 10px;
+}
+
+/* Logo Alignment */
+.giga-logo-left { text-align: left; }
+.giga-logo-left .giga-company-info { text-align: left; }
+
+.giga-logo-center { text-align: center; }
+.giga-logo-center .giga-company-info { text-align: center; }
+
+.giga-logo-right { text-align: right; }
+.giga-logo-right .giga-company-info { text-align: right; }
+
+.giga-logo-container img {
+    max-height: 80px;
+    max-width: 250px;
+    margin-bottom: 10px;
+}

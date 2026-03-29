@@ -1,0 +1,29 @@
+/* Bold Modern */
+.template_03_bold {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.template_03_bold { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.template_03_bold .giga-doc-title h2 {
+    font-weight: 900;
+    font-size: 32px;
+    margin-bottom: 0;
+    color: var(--giga-accent);
+    border-left: 10px solid var(--giga-accent);
+    padding-left: 10px;
+}
+.template_03_bold .giga-table th {
+    border-top: 3px solid #000;
+    border-bottom: 3px solid #000;
+    color: #000;
+    font-weight: bold;
+}
+.template_03_bold .giga-metadata strong {
+    font-weight: bold;
+    color: #000;
+}
+.template_03_bold .giga-totals-table tr:last-child {
+    font-weight: bold;
+    font-size: 1.2em;
+    border-top: 3px solid #000;
+    border-bottom: 3px solid #000;
+}

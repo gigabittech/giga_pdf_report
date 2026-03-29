@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="giga_report_layout">
+        <!-- Main layout that wraps everything -->
+        <!-- Variables passed: o (object), company, doc_type -->
+        <t t-set="company" t-value="company or o.company_id"/>
+        <t t-set="template_class" t-value="company.giga_template or 'template_01_minimal'"/>
+        <t t-set="logo_position" t-value="company.giga_logo_position or 'left'"/>
+        <t t-set="font_size" t-value="'giga-font-' + (company.giga_font_size or 'medium')"/>
+        
+        <!-- Setting up CSS logic -->
+        <style type="text/css">
+            :root {
+                --giga-accent: <t t-esc="company.giga_accent_color or '#2E86C1'"/>;
+            }
+        </style>
+        
+        <div class="header">
+            <div t-attf-class="giga-header giga-logo-#{logo_position}">
+                <div class="giga-logo-container" t-if="company.logo">
+                    <img t-if="company.logo" t-att-src="image_data_uri(company.logo)" alt="Logo"/>
+                </div>
+                <div class="giga-company-info">
+                    <h3 t-field="company.name"/>
+                    <div t-if="company.street" t-field="company.street"/>
+                    <div t-if="company.street2" t-field="company.street2"/>
+                    <div>
+                        <span t-if="company.city" t-field="company.city"/>
+                        <span t-if="company.state_id" t-field="company.state_id.name"/>
+                        <span t-if="company.zip" t-field="company.zip"/>
+                    </div>
+                    <div t-if="company.country_id" t-field="company.country_id.name"/>
+                    <div t-if="company.phone">Tel: <span t-field="company.phone"/></div>
+                    <div t-if="company.email">Email: <span t-field="company.email"/></div>
+                    <div t-if="company.website">Web: <span t-field="company.website"/></div>
+                    <div t-if="company.vat">VAT: <span t-field="company.vat"/></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- The actual article -->
+        <div t-attf-class="article giga-report #{template_class} #{font_size}" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
+            <t t-out="0"/>
+        </div>
+
+        <div class="footer">
+            <div class="giga-footer">
+                <div class="giga-custom-footer" t-if="company.giga_custom_footer_text">
+                    <span t-field="company.giga_custom_footer_text"/>
+                </div>
+
+                <div class="giga-pagination text-center">
+                    Page <span class="page"/> of <span class="topage"/>
+                </div>
+            </div>
+        </div>
+    </template>
+</odoo>

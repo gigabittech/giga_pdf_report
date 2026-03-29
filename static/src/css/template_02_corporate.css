@@ -1,0 +1,29 @@
+/* Corporate Blue */
+.template_02_corporate {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.template_02_corporate .giga-header {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-bottom: 3px solid var(--giga-accent);
+}
+.template_02_corporate .giga-doc-title h2 {
+    background: var(--giga-accent);
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 4px;
+    display: inline-block;
+}
+.template_02_corporate .giga-table th {
+    background-color: var(--giga-accent);
+    color: #fff;
+    border: none;
+}
+.template_02_corporate .giga-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+.template_02_corporate .giga-metadata {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 4px;
+}

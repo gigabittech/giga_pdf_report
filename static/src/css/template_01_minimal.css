@@ -1,0 +1,25 @@
+/* Minimal Clean */
+.template_01_minimal {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.template_01_minimal .giga-doc-title h2 {
+    color: var(--giga-accent);
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.template_01_minimal .giga-table th {
+    border-bottom: 2px solid var(--giga-accent);
+    color: #555;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+.template_01_minimal .giga-metadata strong {
+    color: #888;
+}
+.template_01_minimal .giga-header, .template_01_minimal .giga-footer {
+    border: none;
+}
+.template_01_minimal .giga-totals-table td {
+    border-top: 1px solid #eee;
+}

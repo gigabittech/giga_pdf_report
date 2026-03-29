@@ -1,0 +1,11 @@
+<odoo>
+    <record id="action_report_invoice_giga" model="ir.actions.report">
+        <field name="name">Giga Invoice</field>
+        <field name="model">account.move</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">giga_pdf_report_pro.giga_report_invoice</field>
+        <field name="report_file">giga_pdf_report_pro.giga_report_invoice</field>
+        <field name="binding_model_id" ref="account.model_account_move"/>
+        <field name="binding_type">report</field>
+    </record>
+</odoo>

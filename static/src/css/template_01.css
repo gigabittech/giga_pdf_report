@@ -1,0 +1,19 @@
+.giga-report {
+    font-family: Arial;
+    padding: 20px;
+}
+
+.giga-report h2 {
+    border-bottom: 2px solid #2E86C1;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}

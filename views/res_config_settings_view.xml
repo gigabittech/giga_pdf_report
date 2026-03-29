@@ -1,0 +1,39 @@
+<odoo>
+    <record id="view_giga_settings" model="ir.ui.view">
+        <field name="name">giga.settings</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.view_res_config_settings"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//div[hasclass('settings')]" position="inside">
+
+                <div class="app_settings_block" data-string="Giga PDF Reports">
+
+                    <h2>Giga PDF Reports</h2>
+
+                    <div class="row mt16">
+
+                        <div class="col-12 col-lg-6">
+                            <label>Template</label>
+                            <field name="giga_template"/>
+                        </div>
+
+                        <div class="col-12 col-lg-6">
+                            <label>Accent Color</label>
+                            <field name="giga_accent_color"/>
+                        </div>
+
+                        <div class="col-12 col-lg-6">
+                            <label>Logo Position</label>
+                            <field name="giga_logo_position"/>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </xpath>
+
+        </field>
+    </record>
+</odoo>

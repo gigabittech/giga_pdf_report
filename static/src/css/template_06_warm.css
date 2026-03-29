@@ -1,0 +1,18 @@
+/* Warm Professional */
+.template_06_warm {
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    background-color: #fdfbf7; 
+}
+.template_06_warm .giga-doc-title h2 {
+    color: #4a3b32;
+    text-decoration: underline;
+    text-decoration-color: var(--giga-accent);
+}
+.template_06_warm .giga-table th {
+    background-color: var(--giga-accent);
+    color: #fff;
+    border-radius: 4px;
+}
+.template_06_warm .giga-footer, .template_06_warm .giga-header {
+    border-color: var(--giga-accent);
+}

@@ -1,0 +1,25 @@
+/* Dark Header */
+.template_09_dark {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.template_09_dark .giga-header {
+    background-color: #333;
+    color: #fff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-bottom: 5px solid var(--giga-accent);
+}
+.template_09_dark .giga-header .giga-company-info h3 {
+    color: var(--giga-accent);
+}
+.template_09_dark .giga-doc-title h2 {
+    color: #333;
+    border-bottom: 2px solid #ccc;
+}
+.template_09_dark .giga-table th {
+    background-color: #333;
+    color: #fff;
+}
+.template_09_dark .giga-table tr:hover {
+    background-color: #f9f9f9;
+}

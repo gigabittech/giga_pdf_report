@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.giga.pdf.report</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Giga PDF Reports" string="Giga PDF Reports" name="giga_pdf_report_pro" groups="base.group_erp_manager">
+                    <block title="Giga PDF Report Settings" name="giga_report_settings">
+                        <setting string="Active Template" help="Select the design template for your PDF reports.">
+                            <field name="giga_template" widget="selection"/>
+                        </setting>
+                        <setting string="Accent Color" help="Set the primary color for your reports.">
+                            <field name="giga_accent_color" widget="color"/>
+                        </setting>
+                        <setting string="Show Product Images" help="Display product thumbnail in line items.">
+                            <field name="giga_show_product_images"/>
+                        </setting>
+                        <setting string="Logo Position" help="Position of the company logo on reports.">
+                            <field name="giga_logo_position"/>
+                        </setting>
+                        <setting string="Font Size" help="Base font size for documents.">
+                            <field name="giga_font_size"/>
+                        </setting>
+                        <setting string="Custom Footer Text" help="Additional text at the bottom of every report, e.g., bank details, terms.">
+                            <field name="giga_custom_footer_text"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+    
+    <record id="action_giga_pdf_report_config_settings" model="ir.actions.act_window">
+        <field name="name">Giga PDF Reports</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">inline</field>
+        <field name="context">{'module' : 'giga_pdf_report_pro'}</field>
+    </record>
+    
+    <menuitem id="menu_giga_pdf_report_config"
+              name="Giga PDF Reports"
+              parent="sale.menu_sale_config"
+              sequence="100"
+              action="action_giga_pdf_report_config_settings"
+              groups="base.group_erp_manager"/>
+</odoo>

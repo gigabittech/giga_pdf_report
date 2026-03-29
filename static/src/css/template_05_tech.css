@@ -1,0 +1,21 @@
+/* Tech Startup */
+.template_05_tech {
+    font-family: 'Courier New', Courier, monospace;
+}
+.template_05_tech .giga-doc-title h2 {
+    color: var(--giga-accent);
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-left: 5px solid var(--giga-accent);
+}
+.template_05_tech .giga-table {
+    border: 1px dashed #ccc;
+}
+.template_05_tech .giga-table th {
+    background-color: var(--giga-accent);
+    color: white;
+    font-weight: normal;
+}
+.template_05_tech .giga-totals-table tr td {
+    border-bottom: 1px dashed #ccc;
+}

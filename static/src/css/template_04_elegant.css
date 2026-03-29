@@ -1,0 +1,23 @@
+/* Elegant Serif */
+.template_04_elegant {
+    font-family: 'Times New Roman', Times, serif;
+}
+.template_04_elegant .giga-doc-title h2 {
+    text-align: center;
+    font-style: italic;
+    font-weight: normal;
+    font-size: 28px;
+    border-bottom: 1px solid var(--giga-accent);
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+.template_04_elegant .giga-metadata, .template_04_elegant .giga-customer-info {
+    font-size: 1.1em;
+}
+.template_04_elegant .giga-table th {
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid var(--giga-accent);
+    color: var(--giga-accent);
+    font-style: italic;
+    font-weight: normal;
+}

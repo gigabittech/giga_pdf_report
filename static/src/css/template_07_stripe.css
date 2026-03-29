@@ -1,0 +1,20 @@
+/* Classic Stripe */
+.template_07_stripe {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.template_07_stripe .giga-metadata {
+    border: 2px solid var(--giga-accent);
+    padding: 10px;
+}
+.template_07_stripe .giga-table th {
+    background-color: #eee;
+    color: var(--giga-accent);
+    border-bottom: 2px solid var(--giga-accent);
+    text-transform: uppercase;
+}
+.template_07_stripe .giga-table tr {
+    border-bottom: 1px solid #eee;
+}
+.template_07_stripe .giga-table tr:nth-child(odd) {
+    background-color: #fafafa;
+}

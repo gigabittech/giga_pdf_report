@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="giga_report_saleorder_document">
+        <t t-call="giga_pdf_report_pro.giga_report_layout">
+            <t t-set="doc_type" t-value="'sale_order'"/>
+
+            <div class="giga-customer-info">
+                <strong>Customer:</strong>
+                <div t-field="o.partner_id" t-options='{"widget": "contact", "fields": ["address", "name", "phone", "email"], "no_marker": True}'/>
+                <p t-if="o.partner_id.vat">VAT: <span t-field="o.partner_id.vat"/></p>
+            </div>
+
+            <div class="giga-doc-title">
+                <h2 t-if="o.state not in ['draft','sent']">Order #&#160;<span t-field="o.name"/></h2>
+                <h2 t-if="o.state in ['draft','sent']">Quotation #&#160;<span t-field="o.name"/></h2>
+            </div>
+            
+            <div class="giga-metadata row">
+                <div class="col-3" t-if="o.date_order">
+                    <strong>Order Date:</strong>
+                    <p t-field="o.date_order" t-options='{"widget": "date"}'/>
+                </div>
+                <div class="col-3" t-if="o.validity_date and o.state in ['draft', 'sent']">
+                    <strong>Expiration Date:</strong>
+                    <p t-field="o.validity_date"/>
+                </div>
+                <div class="col-3" t-if="o.client_order_ref">
+                    <strong>Reference:</strong>
+                    <p t-field="o.client_order_ref"/>
+                </div>
+                <div class="col-3" t-if="o.user_id.name">
+                    <strong>Salesperson:</strong>
+                    <p t-field="o.user_id.name"/>
+                </div>
+            </div>
+
+            <table class="giga-table table table-sm">
+                <thead>
+                    <tr>
+                        <th name="th_description" class="text-start">Description</th>
+                        <th name="th_quantity" class="text-end">Quantity</th>
+                        <th name="th_priceunit" class="text-end">Unit Price</th>
+                        <th name="th_discount" t-if="display_discount" class="text-end">Disc.%</th>
+                        <th name="th_taxes" class="text-end">Taxes</th>
+                        <th name="th_subtotal" class="text-end">Amount</th>
+                    </tr>
+                </thead>
+                <tbody class="sale_tbody">
+                    <t t-set="current_subtotal" t-value="0"/>
+                    <t t-foreach="o.order_line" t-as="line">
+                        <t t-set="current_subtotal" t-value="current_subtotal + line.price_subtotal"/>
+                        <tr t-att-class="'bg-200 fw-bold o_line_section' if line.display_type == 'line_section' else 'fst-italic o_line_note' if line.display_type == 'line_note' else ''">
+                            <t t-if="not line.display_type">
+                                <td name="td_name">
+                                    <div style="display: flex; align-items: center;">
+                                        <img t-if="company.giga_show_product_images and line.product_id.image_128" t-att-src="image_data_uri(line.product_id.image_128)" style="max-height: 40px; margin-right: 10px;"/>
+                                        <span t-field="line.name"/>
+                                    </div>
+                                </td>
+                                <td name="td_quantity" class="text-end">
+                                    <span t-field="line.product_uom_qty"/>
+                                    <span t-field="line.product_uom"/>
+                                </td>
+                                <td name="td_priceunit" class="text-end">
+                                    <span t-field="line.price_unit"/>
+                                </td>
+                                <td t-if="display_discount" class="text-end">
+                                    <span t-field="line.discount"/>
+                                </td>
+                                <td name="td_taxes" class="text-end">
+                                    <span t-out="', '.join(line.tax_id.mapped(lambda x: (x.description or x.name)))"/>
+
+                                </td>
+                                <td name="td_subtotal" class="text-end o_price_total">
+                                    <span t-field="line.price_subtotal"/>
+                                </td>
+                            </t>
+                            <t t-if="line.display_type == 'line_section'">
+                                <td name="td_section_line" colspan="99">
+                                    <span t-field="line.name"/>
+                                </td>
+                                <t t-set="current_section" t-value="line"/>
+                                <t t-set="current_subtotal" t-value="0"/>
+                            </t>
+                            <t t-if="line.display_type == 'line_note'">
+                                <td name="td_note_line" colspan="99">
+                                    <span t-field="line.name"/>
+                                </td>
+                            </t>
+                        </tr>
+                    </t>
+                </tbody>
+            </table>
+
+            <div class="clearfix" name="so_total_summary">
+                <div id="total" class="row" name="total">
+                    <div t-attf-class="#{'col-6' if report_type != 'html' else 'col-sm-7 col-md-6'} ms-auto">
+                        <table class="table table-sm table-borderless giga-totals-table">
+                            <!-- Tax totals -->
+                            <t t-set="tax_totals" t-value="o.tax_totals"/>
+                            <!-- Assuming Odoo 16/17+ tax_totals format, or call standard template -->
+                            <t t-call="account.document_tax_totals"/>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="giga-notes" t-if="o.note">
+                <strong>Notes:</strong>
+                <p t-field="o.note"/>
+            </div>
+            
+            <div class="giga-payment-terms" t-if="o.payment_term_id">
+                <strong>Payment Terms:</strong>
+                <p t-field="o.payment_term_id.note"/>
+            </div>
+
+        </t>
+    </template>
+
+    <template id="giga_report_saleorder">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="giga_pdf_report_pro.giga_report_saleorder_document" t-lang="o.partner_id.lang"/>
+            </t>
+        </t>
+    </template>
+</odoo>
