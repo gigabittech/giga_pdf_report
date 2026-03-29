@@ -37,7 +37,6 @@
         <field name="name">Giga PDF Reports</field>
         <field name="res_model">res.config.settings</field>
         <field name="view_mode">form</field>
-        <field name="target">inline</field>
         <field name="context">{'module' : 'giga_pdf_report_pro'}</field>
     </record>
     
