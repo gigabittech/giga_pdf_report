@@ -6,13 +6,13 @@
 .template_06_warm .giga-doc-title h2 {
     color: #4a3b32;
     text-decoration: underline;
-    text-decoration-color: var(--giga-accent);
+    text-decoration-color: #2E86C1;
 }
 .template_06_warm .giga-table th {
-    background-color: var(--giga-accent);
+    background-color: #2E86C1;
     color: #fff;
     border-radius: 4px;
 }
 .template_06_warm .giga-footer, .template_06_warm .giga-header {
-    border-color: var(--giga-accent);
+    border-color: #2E86C1;
 }

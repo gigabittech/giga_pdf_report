@@ -4,14 +4,37 @@
         <!-- Main layout that wraps everything -->
         <!-- Variables passed: o (object), company, doc_type -->
         <t t-set="company" t-value="company or o.company_id"/>
-        <t t-set="template_class" t-value="company.giga_template or 'template_01_minimal'"/>
+        <t t-set="template_class" t-value="company.giga_report_template or 'template_01_minimal'"/>
         <t t-set="logo_position" t-value="company.giga_logo_position or 'left'"/>
         <t t-set="font_size" t-value="'giga-font-' + (company.giga_font_size or 'medium')"/>
         
-        <!-- Setting up CSS logic -->
+        <!-- Direct loading of CSS for wkhtmltopdf compliance -->
+        <link rel="stylesheet" type="text/css" href="/giga_pdf_report_pro/static/src/css/giga_base.css"/>
+        <link rel="stylesheet" type="text/css" t-att-href="'/giga_pdf_report_pro/static/src/css/' + template_class + '.css'"/>
+
         <style type="text/css">
-            :root {
-                --giga-accent: <t t-esc="company.giga_accent_color or '#2E86C1'"/>;
+            .giga-accent-color { color: <t t-out="company.giga_accent_color or '#2E86C1'"/> !important; }
+            .giga-accent-bg { background-color: <t t-out="company.giga_accent_color or '#2E86C1'"/> !important; }
+            .giga-accent-border { border-color: <t t-out="company.giga_accent_color or '#2E86C1'"/> !important; }
+            /* Direct styles for table headers and titles that usually use accent */
+            .<t t-out="template_class"/> .giga-doc-title h2,
+            .<t t-out="template_class"/> .giga-table th,
+            .<t t-out="template_class"/> .giga-accent-color {
+                color: <t t-out="company.giga_accent_color or '#2E86C1'"/> !important;
+            }
+            .<t t-out="template_class"/> .giga-accent-bg,
+            .<t t-out="template_class"/> thead th,
+            .<t t-out="template_class"/> .giga-doc-title.giga-accent-bg {
+                background-color: <t t-out="company.giga_accent_color or '#2E86C1'"/> !important;
+                color: #ffffff !important;
+            }
+            .<t t-out="template_class"/> .giga-doc-title {
+                background: linear-gradient(90deg, <t t-out="company.giga_accent_color or '#2E86C1'"/> 0%, rgba(255,255,255,0) 100%) !important;
+            }
+            .<t t-out="template_class"/> .giga-header,
+            .<t t-out="template_class"/> .giga-footer,
+            .<t t-out="template_class"/> .giga-accent-border {
+                border-color: <t t-out="company.giga_accent_color or '#2E86C1'"/> !important;
             }
         </style>
         

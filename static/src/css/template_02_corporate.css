@@ -5,17 +5,17 @@
 .template_02_corporate .giga-header {
     background-color: #f8f9fa;
     padding: 20px;
-    border-bottom: 3px solid var(--giga-accent);
+    border-bottom: 3px solid #2E86C1;
 }
 .template_02_corporate .giga-doc-title h2 {
-    background: var(--giga-accent);
+    background: #2E86C1;
     color: #fff;
     padding: 10px 15px;
     border-radius: 4px;
     display: inline-block;
 }
 .template_02_corporate .giga-table th {
-    background-color: var(--giga-accent);
+    background-color: #2E86C1;
     color: #fff;
     border: none;
 }

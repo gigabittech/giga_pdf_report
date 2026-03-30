@@ -3,7 +3,7 @@
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 .template_10_colorful .giga-doc-title {
-    background: linear-gradient(90deg, var(--giga-accent) 0%, rgba(255,255,255,0) 100%);
+    background: linear-gradient(90deg, #2E86C1 0%, rgba(255,255,255,0) 100%);
     padding: 20px;
     color: #fff;
     border-radius: 8px 0 0 8px;
@@ -13,12 +13,12 @@
     margin: 0;
 }
 .template_10_colorful .giga-table th {
-    background-color: var(--giga-accent);
+    background-color: #2E86C1;
     color: #fff;
     border-radius: 4px;
 }
 .template_10_colorful .giga-table td {
-    border-bottom: 1px dotted var(--giga-accent);
+    border-bottom: 1px dotted #2E86C1;
 }
 .template_10_colorful .giga-totals-table tr {
     background-color: #f8f9fa;

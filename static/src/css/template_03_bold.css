@@ -7,8 +7,8 @@
     font-weight: 900;
     font-size: 32px;
     margin-bottom: 0;
-    color: var(--giga-accent);
-    border-left: 10px solid var(--giga-accent);
+    color: #2E86C1;
+    border-left: 10px solid #2E86C1;
     padding-left: 10px;
 }
 .template_03_bold .giga-table th {

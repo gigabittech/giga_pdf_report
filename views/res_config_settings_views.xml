@@ -7,10 +7,10 @@
         <field name="inherit_id" ref="base.res_config_settings_view_form"/>
         <field name="arch" type="xml">
             <xpath expr="//form" position="inside">
-                <app data-string="Giga PDF Reports" string="Giga PDF Reports" name="giga_pdf_report_pro" groups="base.group_erp_manager">
+                <app data-string="Giga PDF Reports" string="Giga PDF Reports" name="giga_pdf_report" groups="base.group_erp_manager">
                     <block title="Giga PDF Report Settings" name="giga_report_settings">
                         <setting string="Active Template" help="Select the design template for your PDF reports.">
-                            <field name="giga_template" widget="selection"/>
+                            <field name="giga_report_template" widget="selection"/>
                         </setting>
                         <setting string="Accent Color" help="Set the primary color for your reports.">
                             <field name="giga_accent_color" widget="color"/>
@@ -37,7 +37,8 @@
         <field name="name">Giga PDF Reports</field>
         <field name="res_model">res.config.settings</field>
         <field name="view_mode">form</field>
-        <field name="context">{'module' : 'giga_pdf_report_pro'}</field>
+        <field name="target">current</field>
+        <field name="context">{'module' : 'giga_pdf_report'}</field>
     </record>
     
     <menuitem id="menu_giga_pdf_report_config"
@@ -46,4 +47,4 @@
               sequence="100"
               action="action_giga_pdf_report_config_settings"
               groups="base.group_erp_manager"/>
-</odoo>
+</odoo> 

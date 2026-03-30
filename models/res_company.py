@@ -3,7 +3,7 @@ from odoo import models, fields
 class ResCompany(models.Model):
     _inherit = 'res.company'
 
-    giga_template = fields.Selection([
+    giga_report_template = fields.Selection([
         ('template_01_minimal', 'Minimal Clean'),
         ('template_02_corporate', 'Corporate Blue'),
         ('template_03_bold', 'Bold Modern'),

@@ -23,21 +23,6 @@ Install, select your style from settings, and every printed/emailed document ins
         'report/giga_report_deliveryslip.xml',
         'report/report_actions.xml',
     ],
-    'assets': {
-        'web.report_assets_common': [
-            'giga_pdf_report_pro/static/src/css/giga_base.css',
-            'giga_pdf_report_pro/static/src/css/template_01_minimal.css',
-            'giga_pdf_report_pro/static/src/css/template_02_corporate.css',
-            'giga_pdf_report_pro/static/src/css/template_03_bold.css',
-            'giga_pdf_report_pro/static/src/css/template_04_elegant.css',
-            'giga_pdf_report_pro/static/src/css/template_05_tech.css',
-            'giga_pdf_report_pro/static/src/css/template_06_warm.css',
-            'giga_pdf_report_pro/static/src/css/template_07_stripe.css',
-            'giga_pdf_report_pro/static/src/css/template_08_compact.css',
-            'giga_pdf_report_pro/static/src/css/template_09_dark.css',
-            'giga_pdf_report_pro/static/src/css/template_10_colorful.css',
-        ],
-    },
     'installable': True,
     'application': True,
 }

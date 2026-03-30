@@ -7,10 +7,10 @@
     color: #fff;
     padding: 30px;
     margin-bottom: 30px;
-    border-bottom: 5px solid var(--giga-accent);
+    border-bottom: 5px solid #2E86C1;
 }
 .template_09_dark .giga-header .giga-company-info h3 {
-    color: var(--giga-accent);
+    color: #2E86C1;
 }
 .template_09_dark .giga-doc-title h2 {
     color: #333;

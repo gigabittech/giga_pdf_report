@@ -3,13 +3,13 @@
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 .template_07_stripe .giga-metadata {
-    border: 2px solid var(--giga-accent);
+    border: 2px solid #2E86C1;
     padding: 10px;
 }
 .template_07_stripe .giga-table th {
     background-color: #eee;
-    color: var(--giga-accent);
-    border-bottom: 2px solid var(--giga-accent);
+    color: #2E86C1;
+    border-bottom: 2px solid #2E86C1;
     text-transform: uppercase;
 }
 .template_07_stripe .giga-table tr {
