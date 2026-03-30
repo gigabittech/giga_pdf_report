@@ -8,7 +8,7 @@ Giga PDF Report Pro ships 10 beautifully designed, modern QWeb PDF report templa
 Sale Order/Quotation, Invoice, Purchase Order, and Delivery Slip. 
 Install, select your style from settings, and every printed/emailed document instantly looks professional.
     """,
-    'author': 'Sajib / Giga',
+    'author': 'gigabit',
     'license': 'OPL-1',
     'price': 49.00,
     'currency': 'USD',
