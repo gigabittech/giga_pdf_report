@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#1a1a2e"/>
+  
+  <!-- Dark Header -->
+  <rect x="0" y="0" width="400" height="80" fill="#16213e"/>
+  <rect x="0" y="80" width="400" height="6" fill="#e94560"/>
+  <rect x="30" y="15" width="55" height="50" fill="#e94560" rx="2"/>
+  <rect x="95" y="22" width="200" height="14" fill="#ffffff" rx="2"/>
+  <rect x="95" y="44" width="150" height="10" fill="#a0aec0" rx="2"/>
+  <rect x="95" y="60" width="180" height="10" fill="#a0aec0" rx="2"/>
+  
+  <!-- Dark Document Title -->
+  <rect x="20" y="100" width="180" height="30" fill="#e94560" rx="2"/>
+  
+  <!-- Dark Table Header -->
+  <rect x="20" y="145" width="360" height="40" fill="#16213e" rx="2"/>
+  <rect x="30" y="160" width="100" height="14" fill="#e94560" rx="2"/>
+  <rect x="140" y="160" width="80" height="14" fill="#ffffff" rx="2"/>
+  <rect x="230" y="160" width="80" height="14" fill="#ffffff" rx="2"/>
+  <rect x="320" y="160" width="80" height="14" fill="#ffffff" rx="2"/>
+  
+  <!-- Table Rows -->
+  <rect x="20" y="190" width="360" height="32" fill="#0f3460" stroke="#e94560" stroke-width="1" rx="2"/>
+  <rect x="30" y="200" width="120" height="11" fill="#ffffff" rx="2"/>
+  <rect x="160" y="200" width="60" height="11" fill="#ffffff" rx="2"/>
+  <rect x="230" y="200" width="70" height="11" fill="#ffffff" rx="2"/>
+  <rect x="310" y="200" width="70" height="11" fill="#ffffff" rx="2"/>
+  
+  <rect x="20" y="227" width="360" height="32" fill="#16213e" stroke="#e94560" stroke-width="1" rx="2"/>
+  <rect x="30" y="237" width="110" height="11" fill="#ffffff" rx="2"/>
+  <rect x="160" y="237" width="60" height="11" fill="#ffffff" rx="2"/>
+  <rect x="230" y="237" width="70" height="11" fill="#ffffff" rx="2"/>
+  <rect x="310" y="237" width="70" height="11" fill="#ffffff" rx="2"/>
+  
+  <!-- Dark Totals -->
+  <rect x="250" y="270" width="130" height="30" fill="#e94560" rx="2"/>
+</svg>

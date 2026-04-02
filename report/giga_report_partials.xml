@@ -9,8 +9,8 @@
         <t t-set="font_size" t-value="'giga-font-' + (company.giga_font_size or 'medium')"/>
         
         <!-- Direct loading of CSS for wkhtmltopdf compliance -->
-        <link rel="stylesheet" type="text/css" href="/giga_pdf_report_pro/static/src/css/giga_base.css"/>
-        <link rel="stylesheet" type="text/css" t-att-href="'/giga_pdf_report_pro/static/src/css/' + template_class + '.css'"/>
+        <link rel="stylesheet" type="text/css" href="/giga_pdf_report/static/src/css/giga_base.css"/>
+        <link rel="stylesheet" type="text/css" t-att-href="'/giga_pdf_report/static/src/css/' + template_class + '.css'"/>
 
         <style type="text/css">
             .giga-accent-color { color: <t t-out="company.giga_accent_color or '#2E86C1'"/> !important; }

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
+    <!-- Enhanced Settings View with Visual Template Selector -->
     <record id="res_config_settings_view_form" model="ir.ui.view">
         <field name="name">res.config.settings.view.form.inherit.giga.pdf.report</field>
         <field name="model">res.config.settings</field>
@@ -9,21 +10,163 @@
             <xpath expr="//form" position="inside">
                 <app data-string="Giga PDF Reports" string="Giga PDF Reports" name="giga_pdf_report" groups="base.group_erp_manager">
                     <block title="Giga PDF Report Settings" name="giga_report_settings">
-                        <setting string="Active Template" help="Select the design template for your PDF reports.">
-                            <field name="giga_report_template" widget="selection"/>
+                        
+                        <!-- Visual Template Selector -->
+                        <setting string="Active Template" help="Select the design template for your PDF reports. Click on a template to preview and select it.">
+                            <div class="giga-template-selector">
+                                <div class="giga-template-grid">
+                                    <div class="giga-template-card" data-template="template_01_minimal">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_01_minimal.svg" alt="Minimal Clean"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Minimal Clean</div>
+                                            <div class="giga-template-desc">Clean and simple design</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="giga-template-card" data-template="template_02_corporate">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_02_corporate.svg" alt="Corporate Blue"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Corporate Blue</div>
+                                            <div class="giga-template-desc">Professional corporate style</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="giga-template-card" data-template="template_03_bold">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_03_bold.svg" alt="Bold Modern"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Bold Modern</div>
+                                            <div class="giga-template-desc">Bold and contemporary</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="giga-template-card" data-template="template_04_elegant">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_04_elegant.svg" alt="Elegant Serif"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Elegant Serif</div>
+                                            <div class="giga-template-desc">Elegant with gold accents</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="giga-template-card" data-template="template_05_tech">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_05_tech.svg" alt="Tech Startup"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Tech Startup</div>
+                                            <div class="giga-template-desc">Modern tech aesthetic</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="giga-template-card" data-template="template_06_warm">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_06_warm.svg" alt="Warm Professional"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Warm Professional</div>
+                                            <div class="giga-template-desc">Warm and inviting</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="giga-template-card" data-template="template_07_stripe">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_07_stripe.svg" alt="Classic Stripe"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Classic Stripe</div>
+                                            <div class="giga-template-desc">Stripe-inspired design</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="giga-template-card" data-template="template_08_compact">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_08_compact.svg" alt="Compact Dense"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Compact Dense</div>
+                                            <div class="giga-template-desc">Space-efficient layout</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="giga-template-card" data-template="template_09_dark">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_09_dark.svg" alt="Dark Header"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Dark Header</div>
+                                            <div class="giga-template-desc">Dark modern theme</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="giga-template-card" data-template="template_10_colorful">
+                                        <div class="giga-template-preview">
+                                            <img src="/giga_pdf_report/static/img/template_10_colorful.svg" alt="Colorful Accent"/>
+                                        </div>
+                                        <div class="giga-template-info">
+                                            <div class="giga-template-name">Colorful Accent</div>
+                                            <div class="giga-template-desc">Vibrant gradient design</div>
+                                        </div>
+                                        <div class="giga-template-check">
+                                            <span class="fa fa-check"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Standard selection field -->
+                                <field name="giga_report_template" widget="selection"/>
+                            </div>
                         </setting>
+
                         <setting string="Accent Color" help="Set the primary color for your reports.">
                             <field name="giga_accent_color" widget="color"/>
                         </setting>
+                        
                         <setting string="Show Product Images" help="Display product thumbnail in line items.">
                             <field name="giga_show_product_images"/>
                         </setting>
+                        
                         <setting string="Logo Position" help="Position of the company logo on reports.">
                             <field name="giga_logo_position"/>
                         </setting>
+                        
                         <setting string="Font Size" help="Base font size for documents.">
                             <field name="giga_font_size"/>
                         </setting>
+                        
                         <setting string="Custom Footer Text" help="Additional text at the bottom of every report, e.g., bank details, terms.">
                             <field name="giga_custom_footer_text"/>
                         </setting>

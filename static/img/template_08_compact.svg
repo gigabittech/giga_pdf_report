@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#ffffff"/>
+  
+  <!-- Compact Header -->
+  <rect x="0" y="0" width="400" height="50" fill="#2d3748"/>
+  <rect x="20" y="8" width="35" height="34" fill="#4a5568" rx="2"/>
+  <rect x="65" y="12" width="150" height="9" fill="#ffffff" rx="2"/>
+  <rect x="65" y="26" width="110" height="7" fill="#a0aec0" rx="2"/>
+  <rect x="65" y="38" width="130" height="7" fill="#a0aec0" rx="2"/>
+  
+  <!-- Compact Document Title -->
+  <rect x="20" y="65" width="120" height="20" fill="#2d3748" rx="2"/>
+  
+  <!-- Compact Table Header -->
+  <rect x="20" y="95" width="360" height="28" fill="#2d3748" rx="2"/>
+  <rect x="28" y="104" width="70" height="10" fill="#ffffff" rx="2"/>
+  <rect x="108" y="104" width="55" height="10" fill="#ffffff" rx="2"/>
+  <rect x="173" y="104" width="55" height="10" fill="#ffffff" rx="2"/>
+  <rect x="238" y="104" width="55" height="10" fill="#ffffff" rx="2"/>
+  <rect x="303" y="104" width="55" height="10" fill="#ffffff" rx="2"/>
+  
+  <!-- Table Rows -->
+  <rect x="20" y="128" width="360" height="24" fill="#f7fafc" stroke="#e2e8f0" stroke-width="0.5" rx="2"/>
+  <rect x="28" y="135" width="80" height="8" fill="#2d3748" rx="2"/>
+  <rect x="115" y="135" width="45" height="8" fill="#2d3748" rx="2"/>
+  <rect x="173" y="135" width="50" height="8" fill="#2d3748" rx="2"/>
+  <rect x="238" y="135" width="50" height="8" fill="#2d3748" rx="2"/>
+  <rect x="303" y="135" width="50" height="8" fill="#2d3748" rx="2"/>
+  
+  <rect x="20" y="157" width="360" height="24" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.5" rx="2"/>
+  <rect x="28" y="164" width="75" height="8" fill="#2d3748" rx="2"/>
+  <rect x="115" y="164" width="45" height="8" fill="#2d3748" rx="2"/>
+  <rect x="173" y="164" width="50" height="8" fill="#2d3748" rx="2"/>
+  <rect x="238" y="164" width="50" height="8" fill="#2d3748" rx="2"/>
+  <rect x="303" y="164" width="50" height="8" fill="#2d3748" rx="2"/>
+  
+  <rect x="20" y="186" width="360" height="24" fill="#f7fafc" stroke="#e2e8f0" stroke-width="0.5" rx="2"/>
+  <rect x="28" y="193" width="85" height="8" fill="#2d3748" rx="2"/>
+  <rect x="115" y="193" width="45" height="8" fill="#2d3748" rx="2"/>
+  <rect x="173" y="193" width="50" height="8" fill="#2d3748" rx="2"/>
+  <rect x="238" y="193" width="50" height="8" fill="#2d3748" rx="2"/>
+  <rect x="303" y="193" width="50" height="8" fill="#2d3748" rx="2"/>
+  
+  <rect x="20" y="215" width="360" height="24" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.5" rx="2"/>
+  <rect x="28" y="222" width="70" height="8" fill="#2d3748" rx="2"/>
+  <rect x="115" y="222" width="45" height="8" fill="#2d3748" rx="2"/>
+  <rect x="173" y="222" width="50" height="8" fill="#2d3748" rx="2"/>
+  <rect x="238" y="222" width="50" height="8" fill="#2d3748" rx="2"/>
+  <rect x="303" y="222" width="50" height="8" fill="#2d3748" rx="2"/>
+  
+  <!-- Compact Totals -->
+  <rect x="250" y="250" width="130" height="20" fill="#2d3748" rx="2"/>
+  
+  <!-- Compact Footer -->
+  <rect x="0" y="280" width="400" height="20" fill="#2d3748"/>
+</svg>

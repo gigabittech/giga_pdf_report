@@ -3,38 +3,38 @@
     <data>
         <!-- Sales Order -->
         <record id="sale.action_report_saleorder" model="ir.actions.report">
-            <field name="report_name">giga_pdf_report_pro.giga_report_saleorder</field>
-            <field name="report_file">giga_pdf_report_pro.giga_report_saleorder</field>
+            <field name="report_name">giga_pdf_report.giga_report_saleorder</field>
+            <field name="report_file">giga_pdf_report.giga_report_saleorder</field>
         </record>
 
         <!-- Invoice -->
         <record id="account.account_invoices" model="ir.actions.report">
-            <field name="report_name">giga_pdf_report_pro.giga_report_invoice</field>
-            <field name="report_file">giga_pdf_report_pro.giga_report_invoice</field>
+            <field name="report_name">giga_pdf_report.giga_report_invoice</field>
+            <field name="report_file">giga_pdf_report.giga_report_invoice</field>
         </record>
-        
+
         <!-- Invoice without payment -->
         <record id="account.account_invoices_without_payment" model="ir.actions.report">
-            <field name="report_name">giga_pdf_report_pro.giga_report_invoice</field>
-            <field name="report_file">giga_pdf_report_pro.giga_report_invoice</field>
+            <field name="report_name">giga_pdf_report.giga_report_invoice</field>
+            <field name="report_file">giga_pdf_report.giga_report_invoice</field>
         </record>
 
         <!-- Purchase Order -->
         <record id="purchase.action_report_purchase_order" model="ir.actions.report">
-            <field name="report_name">giga_pdf_report_pro.giga_report_purchaseorder</field>
-            <field name="report_file">giga_pdf_report_pro.giga_report_purchaseorder</field>
+            <field name="report_name">giga_pdf_report.giga_report_purchaseorder</field>
+            <field name="report_file">giga_pdf_report.giga_report_purchaseorder</field>
         </record>
-        
+
         <!-- RFQ -->
         <record id="purchase.report_purchase_quotation" model="ir.actions.report">
-            <field name="report_name">giga_pdf_report_pro.giga_report_purchaseorder</field>
-            <field name="report_file">giga_pdf_report_pro.giga_report_purchaseorder</field>
+            <field name="report_name">giga_pdf_report.giga_report_purchaseorder</field>
+            <field name="report_file">giga_pdf_report.giga_report_purchaseorder</field>
         </record>
 
         <!-- Delivery Slip -->
         <record id="stock.action_report_delivery" model="ir.actions.report">
-            <field name="report_name">giga_pdf_report_pro.giga_report_deliveryslip</field>
-            <field name="report_file">giga_pdf_report_pro.giga_report_deliveryslip</field>
+            <field name="report_name">giga_pdf_report.giga_report_deliveryslip</field>
+            <field name="report_file">giga_pdf_report.giga_report_deliveryslip</field>
         </record>
     </data>
 </odoo>

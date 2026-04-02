@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Legacy template selector view - kept for backward compatibility -->
+    <!-- This file is maintained for database compatibility only -->
+    <!-- The actual template selector functionality is in res_config_settings_views.xml -->
+    <record id="giga_template_selector_view" model="ir.ui.view">
+        <field name="name">giga.template.selector.view</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <!-- Empty inherit - functionality moved to res_config_settings_views.xml -->
+            <xpath expr="//form" position="inside"/>
+        </field>
+    </record>
+</odoo>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <template id="giga_report_invoice_document">
-        <t t-call="giga_pdf_report_pro.giga_report_layout">
+        <t t-call="giga_pdf_report.giga_report_layout">
             <t t-set="doc_type" t-value="'invoice'"/>
 
             <div class="giga-customer-info">
@@ -156,7 +156,7 @@
     <template id="giga_report_invoice">
         <t t-call="web.html_container">
             <t t-foreach="docs" t-as="o">
-                <t t-call="giga_pdf_report_pro.giga_report_invoice_document" t-lang="o.partner_id.lang"/>
+                <t t-call="giga_pdf_report.giga_report_invoice_document" t-lang="o.partner_id.lang"/>
             </t>
         </t>
     </template>

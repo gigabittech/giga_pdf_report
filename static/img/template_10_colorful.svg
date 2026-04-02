@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#ffffff"/>
+  
+  <!-- Colorful Header Gradient -->
+  <defs>
+    <linearGradient id="colorfulGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="50%" style="stop-color:#764ba2"/>
+      <stop offset="100%" style="stop-color:#f093fb"/>
+    </linearGradient>
+  </defs>
+  
+  <rect x="0" y="0" width="400" height="75" fill="url(#colorfulGradient)"/>
+  <rect x="30" y="15" width="52" height="45" fill="#ffffff" rx="2"/>
+  <rect x="92" y="20" width="195" height="12" fill="#ffffff" rx="2"/>
+  <rect x="92" y="40" width="145" height="9" fill="#e0e7ff" rx="2"/>
+  <rect x="92" y="55" width="175" height="9" fill="#e0e7ff" rx="2"/>
+  
+  <!-- Colorful Accent -->
+  <rect x="0" y="75" width="400" height="5" fill="#667eea"/>
+  
+  <!-- Colorful Document Title -->
+  <rect x="20" y="95" width="175" height="28" fill="url(#colorfulGradient)" rx="2"/>
+  
+  <!-- Colorful Table Header -->
+  <rect x="20" y="140" width="360" height="38" fill="url(#colorfulGradient)" rx="2"/>
+  <rect x="30" y="154" width="95" height="13" fill="#ffffff" rx="2"/>
+  <rect x="135" y="154" width="75" height="13" fill="#ffffff" rx="2"/>
+  <rect x="220" y="154" width="75" height="13" fill="#ffffff" rx="2"/>
+  <rect x="305" y="154" width="75" height="13" fill="#ffffff" rx="2"/>
+  
+  <!-- Table Rows -->
+  <rect x="20" y="183" width="360" height="32" fill="#f8f9fa" stroke="#e2e8f0" stroke-width="1" rx="2"/>
+  <rect x="30" y="192" width="115" height="10" fill="#667eea" rx="2"/>
+  <rect x="155" y="192" width="55" height="10" fill="#667eea" rx="2"/>
+  <rect x="220" y="192" width="65" height="10" fill="#667eea" rx="2"/>
+  <rect x="295" y="192" width="65" height="10" fill="#667eea" rx="2"/>
+  
+  <rect x="20" y="220" width="360" height="32" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="2"/>
+  <rect x="30" y="229" width="105" height="10" fill="#764ba2" rx="2"/>
+  <rect x="155" y="229" width="55" height="10" fill="#764ba2" rx="2"/>
+  <rect x="220" y="229" width="65" height="10" fill="#764ba2" rx="2"/>
+  <rect x="295" y="229" width="65" height="10" fill="#764ba2" rx="2"/>
+  
+  <!-- Colorful Totals -->
+  <rect x="250" y="262" width="130" height="28" fill="url(#colorfulGradient)" rx="2"/>
+  
+  <!-- Colorful Footer -->
+  <rect x="0" y="290" width="400" height="10" fill="url(#colorfulGradient)"/>
+</svg>

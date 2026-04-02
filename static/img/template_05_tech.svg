@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f0f2f5"/>
+  
+  <!-- Tech Header -->
+  <rect x="0" y="0" width="400" height="75" fill="#1e293b"/>
+  <rect x="0" y="0" width="400" height="3" fill="#3b82f6"/>
+  <rect x="30" y="18" width="50" height="39" fill="#3b82f6" rx="2"/>
+  <rect x="90" y="22" width="200" height="11" fill="#ffffff" rx="2"/>
+  <rect x="90" y="40" width="150" height="9" fill="#94a3b8" rx="2"/>
+  <rect x="90" y="55" width="180" height="9" fill="#94a3b8" rx="2"/>
+  
+  <!-- Tech Document Title -->
+  <rect x="20" y="95" width="180" height="28" fill="#3b82f6" rx="2"/>
+  
+  <!-- Tech Table Header -->
+  <rect x="20" y="140" width="360" height="38" fill="#1e293b" rx="2"/>
+  <rect x="30" y="153" width="95" height="13" fill="#3b82f6" rx="2"/>
+  <rect x="135" y="153" width="75" height="13" fill="#ffffff" rx="2"/>
+  <rect x="220" y="153" width="75" height="13" fill="#ffffff" rx="2"/>
+  <rect x="305" y="153" width="75" height="13" fill="#ffffff" rx="2"/>
+  
+  <!-- Table Rows -->
+  <rect x="20" y="183" width="360" height="32" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="2"/>
+  <rect x="30" y="192" width="115" height="10" fill="#1e293b" rx="2"/>
+  <rect x="155" y="192" width="55" height="10" fill="#1e293b" rx="2"/>
+  <rect x="220" y="192" width="65" height="10" fill="#1e293b" rx="2"/>
+  <rect x="295" y="192" width="65" height="10" fill="#1e293b" rx="2"/>
+  
+  <rect x="20" y="220" width="360" height="32" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="2"/>
+  <rect x="30" y="229" width="105" height="10" fill="#1e293b" rx="2"/>
+  <rect x="155" y="229" width="55" height="10" fill="#1e293b" rx="2"/>
+  <rect x="220" y="229" width="65" height="10" fill="#1e293b" rx="2"/>
+  <rect x="295" y="229" width="65" height="10" fill="#1e293b" rx="2"/>
+  
+  <!-- Tech Totals -->
+  <rect x="250" y="262" width="130" height="28" fill="#3b82f6" rx="2"/>
+  
+  <!-- Tech Footer -->
+  <rect x="0" y="290" width="400" height="10" fill="#1e293b"/>
+</svg>
